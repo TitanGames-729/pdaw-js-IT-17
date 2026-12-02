@@ -1,11 +1,31 @@
 <!DOCTYPE html>
 <html lang="ro">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Pepiniera Răsad Verde 🌱</title>
 </head>
+
 <body>
-    
+    <section class="plant-counter-section">
+        <h1>Pepiniera Răsad Verde 🌱</h1>
+        <p>Comandă răsaduri pentru grădină</p>
+        <div class="plant-counter-container">
+            <p id="plant-label">Răsaduri</p>
+            <div class="plant-counter">
+                <button id="decrement-button">-</button>
+                <span id="plant-count">0</span>
+                <button id="increment-button">+</button>
+            </div>
+            <p id="price-label">12 lei / răsad</p>
+            <p id="total-price">Total: <span id="total-price-amount">0</span> lei</p>
+        </div>
+        <p id="discount-message">Reducere 10% de la 20 răsaduri</p>
+        <p id="plant-limit">Cel mult 30 de răsaduri pe comandă</p>
+        <button id="reset-button">Resetează</button>
+    </section>
+    <script src="js/app.js"></script>
 </body>
+
 </html>
