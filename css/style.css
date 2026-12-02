@@ -1,12 +1,126 @@
 body {
     background-color: #1b4332;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    font-family: Arial;
 }
 
 .plant-counter-section {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* flex-direction: column; */
+}
+
+.plant-counter-section p {
+    margin-top: 5px;
+}
+
+.plant-counter-section p#plant-label {
+    margin-top: 5px;
+    font-weight: bold;
+    color: black;
+}
+
+button#increment-button, button#decrement-button {
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    background-color: #52b788;
+    border-color: rgba(0, 0, 0, 0);
+    color: white;
+    font-size: x-large;
+    /* font-weight: bold; */
+}
+
+button#increment-button:active, button#decrement-button:active {
+    background-color: #1b4332;
+}
+
+button#increment-button:disabled, button#decrement-button:disabled {
+    background-color: #cccccc;
+}
+p#description {
+    color: gray;
+    margin-top: 0px;
+    margin-bottom: 10px;
+}
+
+.centered {
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+div#plant-cassette {
+    width: 340px;
     background-color: white;
     border-radius: 10px;
-    
+    padding: 30px;
+}
+
+h1 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #1b4332;
+}
+
+.plant-counter{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+div#end-section button{
+    width: 100%;
+    padding: 10px;
+    background-color: white;
+    border: 1px solid #1b4332;
+    color: #1b4332;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+div#end-section button:active{ 
+    background-color: black;
+    color: white;
+    /* border-color: white; */
+}
+
+span#plant-count {
+    font-weight: bold;
+    font-size: 48px;
+    color: #1b4332;
+}
+
+p#price-label {
+    margin: 10px 0px 0px 0px;
+    color: gray;
+    font-size: small;
+}
+
+p#total-price {
+    font-weight: bold;
+    font-size: large;
+}
+
+div#end-section p{
+    text-align: center;
+    padding: 5px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: small;
+}
+
+div#end-section p#discount-message{
+    display: none;
+    background-color: #e3f6e8;
+    color: #52b788;
+}
+
+div#end-section p#plant-limit{
+    display: none;
+    background-color: #fff4e0;
+    color: #9e7528;
 }
